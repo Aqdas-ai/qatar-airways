@@ -1,0 +1,170 @@
+[
+ {
+  "page": "global",
+  "number": 1,
+  "path": "/images/logo.png",
+  "label": "Main logo"
+ },
+ {
+  "page": "global",
+  "number": 2,
+  "path": "/images/oneworld.png",
+  "label": "Partner logo"
+ },
+ {
+  "page": "help",
+  "number": 1,
+  "path": "/images/heroimage2.avif",
+  "label": "Qatar Airways customer assistance"
+ },
+ {
+  "page": "help",
+  "number": 2,
+  "path": "/images/suitcaseman.avif",
+  "label": "Baggage"
+ },
+ {
+  "page": "help",
+  "number": 3,
+  "path": "/images/hostess.jpg",
+  "label": "Transit accommodation"
+ },
+ {
+  "page": "help",
+  "number": 4,
+  "path": "/images/seat.jpg",
+  "label": "Flight status"
+ },
+ {
+  "page": "help",
+  "number": 5,
+  "path": "/images/app.jpg",
+  "label": "Premium travel experience"
+ },
+ {
+  "page": "home",
+  "number": 1,
+  "path": "/images/plane img.avif",
+  "label": "Qatar Airways autumn offers"
+ },
+ {
+  "page": "home",
+  "number": 2,
+  "path": "/images/app.jpg",
+  "label": "Qatar Airways app"
+ },
+ {
+  "page": "home",
+  "number": 3,
+  "path": "/images/istanbul.avif",
+  "label": "Istanbul destination"
+ },
+ {
+  "page": "home",
+  "number": 4,
+  "path": "/images/suitcaseman.avif",
+  "label": "Business travel"
+ },
+ {
+  "page": "home",
+  "number": 5,
+  "path": "/images/hostess.jpg",
+  "label": "Qatar Airways onboard experience"
+ },
+ {
+  "page": "home",
+  "number": 6,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/horizontal-2/destinations/united-states/new-york/h2-new-york-city.jpg?wid=733&hei=425",
+  "label": "New York City"
+ },
+ {
+  "page": "home",
+  "number": 7,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/square/destinations/qatar/doha/s-doha-aspire-park-greenery.jpg?wid=360&hei=360",
+  "label": "Doha"
+ },
+ {
+  "page": "home",
+  "number": 8,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-states/washington/s-washington.jpg?wid=360&hei=360",
+  "label": "Washington"
+ },
+ {
+  "page": "home",
+  "number": 9,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-kingom/london/s-london-outdoor.jpg?wid=360&hei=360",
+  "label": "London"
+ },
+ {
+  "page": "home",
+  "number": 10,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-kingom/manchester/s-manchester-city2.jpg?wid=360&hei=360",
+  "label": "Manchester"
+ },
+ {
+  "page": "home",
+  "number": 11,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/horizontal-2/destinations/canada/toronto/h2-toronto.jpg?wid=733&hei=425",
+  "label": "Toronto"
+ },
+ {
+  "page": "home",
+  "number": 12,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/horizontal-2/destinations/united-states/chicago/h2-chicago-city-primary.jpg?wid=733&hei=425",
+  "label": "Chicago"
+ },
+ {
+  "page": "home",
+  "number": 13,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/square/destinations/australia/melbourne-/s-melbourne-outdoor.jpg?wid=360&hei=360",
+  "label": "Melbourne"
+ },
+ {
+  "page": "home",
+  "number": 14,
+  "path": "https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-states/dallas/s-dallas-city.jpg?wid=360&hei=360",
+  "label": "Dallas"
+ },
+ {
+  "page": "home",
+  "number": 15,
+  "path": "/images/hat.webp",
+  "label": "Qatar Airways Privilege Club benefits"
+ },
+ {
+  "page": "home",
+  "number": 16,
+  "path": "/images/seat.jpg",
+  "label": "Comfortable aircraft seating"
+ },
+ {
+  "page": "home",
+  "number": 17,
+  "path": "/images/suitcasewoman.jpg",
+  "label": "Qatar Airways travel benefits"
+ },
+ {
+  "page": "oneworld",
+  "number": 1,
+  "path": "/images/Oneworld3.png",
+  "label": "oneworld"
+ },
+ {
+  "page": "oneworld",
+  "number": 2,
+  "path": "/images/aircraft2.jpg",
+  "label": "oneworld airline aircraft flying above the clouds"
+ },
+ {
+  "page": "oneworld",
+  "number": 3,
+  "path": "https://dmassets.qatarairways.com/adobe/assets/urn:aaid:aem:5ce335cc-24e6-4ce0-a1e0-144bb977a117/as/as-201x304.svg?quality=95",
+  "label": "Alaska Airlines"
+ },
+ {
+  "page": "oneworld",
+  "number": 4,
+  "path": "https://dmassets.qatarairways.com/adobe/assets/urn:aaid:aem:24368e5f-ed47-4e72-bd94-99526abdf084/as/aa-201x304.svg?quality=95",
+  "label": "American Airlines"
+ }
+]

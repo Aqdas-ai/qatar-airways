@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings | Qatar Airways</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="bookings" class="bg-gray-100 text-gray-800 font-[Arial,Helvetica,sans-serif]">
+<header class="bg-white border-b">
+    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+        <a href="index.html"><img data-image="global:1" src="images/logo.png" alt="Qatar Airways" class="w-32"></a>
+        <a href="book.html" class="text-sm font-semibold text-[#5c0a29] hover:underline">Book a flight</a>
+    </div>
+</header>
+
+<main class="max-w-4xl mx-auto px-4 py-6">
+    <h1 class="text-2xl font-semibold text-[#5c0a29] mb-4">My bookings</h1>
+
+    <form id="filterForm" class="bg-white p-5 rounded-xl shadow grid gap-3 md:grid-cols-[1fr_1fr_auto]">
+        <input id="filterEmail" type="email" placeholder="Email used for the booking" class="border p-3 rounded" required>
+        <input id="filterRef" placeholder="Booking reference (optional)" class="border p-3 rounded uppercase">
+        <button class="bg-[#5c0a29] text-white px-6 py-3 rounded font-semibold">Find bookings</button>
+    </form>
+
+    <p id="message" class="my-4"></p>
+    <div id="bookingList" class="space-y-4"></div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/bookings.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

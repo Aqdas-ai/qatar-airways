@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | Qatar Airways</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="account" class="bg-gray-100 p-6">
+    <div class="max-w-xl mx-auto bg-white p-8 rounded-xl shadow">
+        <h1 class="text-3xl font-bold text-red-900 mb-6">My Account</h1>
+
+        <p id="message" class="my-4"></p>
+
+        <div id="accountBox" class="hidden">
+
+            <div class="border p-4 rounded mb-6">
+                <p class="text-sm text-gray-500">Name</p>
+                <p id="userName" class="font-bold mb-3"></p>
+                <p class="text-sm text-gray-500">Email</p>
+                <p id="userEmail" class="font-bold"></p>
+            </div>
+
+            <h2 class="text-xl font-bold mb-3">Update my details</h2>
+
+            <form id="updateForm" class="space-y-3">
+                <input name="name" placeholder="Full Name"
+                    class="w-full border p-3 rounded" required>
+
+                <input name="newPassword" type="password" placeholder="New password (leave empty to keep the old one)"
+                    class="w-full border p-3 rounded" minlength="6">
+
+                <input name="currentPassword" type="password" placeholder="Current password (required)"
+                    class="w-full border p-3 rounded" required>
+
+                <button class="bg-red-900 text-white px-6 py-3 rounded">
+                    Save Changes
+                </button>
+            </form>
+
+            <h2 class="text-xl font-bold mt-8 mb-3">Delete my account</h2>
+
+            <form id="deleteForm" class="space-y-3">
+                <input name="password" type="password" placeholder="Enter your password to confirm"
+                    class="w-full border p-3 rounded" required>
+
+                <button class="bg-gray-700 text-white px-6 py-3 rounded">
+                    Delete Account
+                </button>
+            </form>
+
+        </div>
+
+        <a href="index.html" class="inline-block mt-6 text-red-900 underline">Home</a>
+        <a href="flights.html" class="inline-block mt-6 ml-4 text-red-900 underline">Flights</a>
+        <a href="bookings.html" class="inline-block mt-6 ml-4 text-red-900 underline">Bookings</a>
+        <a href="login.html" class="inline-block mt-6 ml-4 text-red-900 underline">Log out</a>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/account.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

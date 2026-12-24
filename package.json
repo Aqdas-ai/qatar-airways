@@ -1,0 +1,26 @@
+{
+  "name": "qatar-airways-project",
+  "version": "1.0.0",
+  "description": "Qatar Airways clone - Web Application Development semester project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "connect-mongo": "^5.1.0",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "overrides": {
+    "mongodb": "6.22.0"
+  }
+}

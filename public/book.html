@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a flight | Qatar Airways</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="book" class="bg-gray-100 text-gray-800 font-[Arial,Helvetica,sans-serif]">
+<header class="bg-white border-b">
+    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+        <a href="index.html"><img data-image="global:1" src="images/logo.png" alt="Qatar Airways" class="w-32"></a>
+        <a href="bookings.html" class="text-sm font-semibold text-[#5c0a29] hover:underline">My bookings</a>
+    </div>
+</header>
+
+<main class="max-w-4xl mx-auto px-4 py-6">
+    <h1 id="title" class="text-2xl font-semibold text-[#5c0a29] mb-1">Book a flight</h1>
+    <p id="editNote" class="hidden mb-3 text-sm bg-amber-50 border border-amber-300 text-amber-900 p-3 rounded"></p>
+
+    <ol class="flex gap-2 my-4 text-xs font-semibold">
+        <li data-dot="1" class="flex-1 text-center py-2 rounded">1 Flight</li>
+        <li data-dot="2" class="flex-1 text-center py-2 rounded">2 Passengers</li>
+        <li data-dot="3" class="flex-1 text-center py-2 rounded">3 Review &amp; confirm</li>
+    </ol>
+
+    <p id="message" class="my-3"></p>
+
+    <section id="step1" class="space-y-4">
+        <div class="bg-white p-5 rounded-xl shadow grid gap-3 md:grid-cols-[1fr_auto_1fr]">
+            <label class="block text-xs text-gray-500">From
+                <select id="from" class="mt-1 w-full border p-3 rounded text-sm text-gray-900"></select></label>
+            <button id="swap" type="button" title="Swap" class="self-end border rounded px-4 py-3 text-[#5c0a29] hover:bg-gray-50">⇄</button>
+            <label class="block text-xs text-gray-500">To
+                <select id="to" class="mt-1 w-full border p-3 rounded text-sm text-gray-900"></select></label>
+            <label class="block text-xs text-gray-500">Cabin
+                <select id="cabin" class="mt-1 w-full border p-3 rounded text-sm text-gray-900">
+                    <option>Economy</option><option>Business</option></select></label>
+            <span></span>
+            <label class="block text-xs text-gray-500">Passengers
+                <select id="pax" class="mt-1 w-full border p-3 rounded text-sm text-gray-900">
+                    <option value="1">1 passenger</option><option value="2">2 passengers</option>
+                    <option value="3">3 passengers</option><option value="4">4 passengers</option>
+                    <option value="5">5 passengers</option></select></label>
+        </div>
+
+        <div id="dates" class="grid grid-cols-4 sm:grid-cols-7 gap-2"></div>
+        <div id="results" class="space-y-3"></div>
+    </section>
+
+    <section id="step2" class="hidden">
+        <div id="flightSummary" class="bg-white p-4 rounded-xl shadow mb-4"></div>
+        <form id="passengerForm" class="space-y-4">
+            <div id="passengerFields" class="space-y-4"></div>
+            <div class="bg-white p-5 rounded-xl shadow">
+                <h2 class="font-semibold mb-3">Contact details</h2>
+                <div class="grid gap-3 md:grid-cols-2">
+                    <input name="email" type="email" placeholder="Email (for your e-ticket)" class="border p-3 rounded" required>
+                    <input name="phone" type="tel" placeholder="Phone (optional)" class="border p-3 rounded">
+                </div>
+            </div>
+            <div class="flex gap-3">
+                <button type="button" id="back1" class="bg-gray-300 px-6 py-3 rounded">Back</button>
+                <button class="bg-[#5c0a29] text-white px-6 py-3 rounded font-semibold">Review booking</button>
+            </div>
+        </form>
+    </section>
+
+    <section id="step3" class="hidden">
+        <div id="review" class="bg-white p-5 rounded-xl shadow space-y-4"></div>
+        <div class="flex gap-3 mt-4">
+            <button id="back2" type="button" class="bg-gray-300 px-6 py-3 rounded">Back</button>
+            <button id="confirmBtn" type="button" class="bg-[#5c0a29] text-white px-6 py-3 rounded font-semibold">Confirm booking</button>
+        </div>
+    </section>
+
+    <section id="step4" class="hidden">
+        <div id="done" class="bg-white p-6 rounded-xl shadow"></div>
+        <div class="flex gap-4 mt-4 text-sm font-semibold text-[#5c0a29]">
+            <a href="bookings.html" class="underline">Manage my bookings</a>
+            <a href="book.html" class="underline">Book another flight</a>
+            <a href="index.html" class="underline">Home</a>
+        </div>
+    </section>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/book.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

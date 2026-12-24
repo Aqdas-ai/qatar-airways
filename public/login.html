@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Qatar Airways</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="login" class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+        <h1 class="text-3xl font-bold text-red-900 mb-6 text-center">Log in</h1>
+
+        <form id="loginForm" class="space-y-4">
+            <input type="email" name="email" placeholder="Email"
+                class="w-full border p-3 rounded-lg" required>
+
+            <input type="password" name="password" placeholder="Password"
+                class="w-full border p-3 rounded-lg" required>
+
+            <p id="message" class="text-center"></p>
+
+            <button class="w-full bg-red-900 text-white p-3 rounded-lg">
+                Login
+            </button>
+        </form>
+
+        <p class="mt-5 text-center">
+            New here?
+            <a href="register.html" class="text-red-800 underline">Create an account</a>
+        </p>
+        <a href="index.html" class="block text-center mt-4">Back to Home</a>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/login.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

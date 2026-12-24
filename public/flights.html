@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flights | Qatar Airways</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="flights" class="bg-gray-100 p-6">
+    <div class="max-w-3xl mx-auto bg-white p-8 rounded-xl shadow">
+        <h1 class="text-3xl font-bold text-red-900 mb-6">Flights</h1>
+
+        <form id="flightForm" class="space-y-3">
+            <input name="flightNumber" placeholder="Flight Number (e.g. QR701)"
+                class="w-full border p-3 rounded" required>
+
+            <input name="origin" placeholder="From"
+                class="w-full border p-3 rounded" required>
+
+            <input name="destination" placeholder="To"
+                class="w-full border p-3 rounded" required>
+
+            <input name="departureDate" type="date"
+                class="w-full border p-3 rounded" required>
+
+            <input name="price" type="number" min="0" placeholder="Price (USD)"
+                class="w-full border p-3 rounded" required>
+
+            <div class="flex gap-3">
+                <button id="submitBtn" class="bg-red-900 text-white px-6 py-3 rounded">
+                    Add Flight
+                </button>
+
+                <button id="cancelEditBtn" type="button" class="hidden bg-gray-300 px-6 py-3 rounded">
+                    Cancel
+                </button>
+            </div>
+        </form>
+
+        <p id="message" class="my-4"></p>
+        <h2 class="text-xl font-bold mt-6 mb-3">Search Flights</h2>
+
+        <form id="searchForm" class="grid grid-cols-1 md:grid-cols-4 gap-2 mb-4">
+            <input id="searchOrigin" placeholder="From" class="border p-3 rounded">
+            <input id="searchDestination" placeholder="To" class="border p-3 rounded">
+            <input id="searchDate" type="date" class="border p-3 rounded">
+
+            <div class="flex gap-2">
+                <button class="flex-1 bg-red-900 text-white px-4 rounded">Search</button>
+                <button id="showAllBtn" type="button" class="flex-1 bg-gray-200 px-4 rounded">All</button>
+            </div>
+        </form>
+
+        <div id="flightList"></div>
+
+        <a href="index.html" class="inline-block mt-6 text-red-900 underline">Home</a>
+        <a href="bookings.html" class="inline-block mt-6 ml-4 text-red-900 underline">Bookings</a>
+        <a href="login.html" class="inline-block mt-6 ml-4 text-red-900 underline">Login</a>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/flights.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

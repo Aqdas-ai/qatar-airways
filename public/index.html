@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qatar Airways | Fly with Confidence</title>
+    <meta name="theme-color" content="#5c0a29">
+    <meta name="description" content="Explore destinations, discover offers and plan your journey with this Qatar Airways-inspired homepage demo.">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="home" class="bg-white text-gray-800 overflow-x-hidden font-[Arial,Helvetica,sans-serif] [&_a]:transition [&_a]:duration-200 [&_button]:transition [&_button]:duration-200">
+<div class="bg-gray-100 border-b border-gray-200 px-6 py-3">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center gap-3 text-sm">
+        <div class="font-semibold text-gray-800">
+            Travel alerts
+        </div>
+        <div data-alerts="bar" class="flex flex-col md:flex-row flex-wrap gap-3 md:gap-6">
+            <a href="#" class="text-gray-700 hover:underline">
+                Passengers flying between Doha and Auckland on QR914 and QR915
+            </a>
+            <a href="#" class="text-gray-700 hover:underline">
+                18 June 2026: Updates on Travelling with Power Banks
+            </a>
+        </div>
+    </div>
+</div>
+<header class="relative z-50 bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 max-md:px-4 relative">      
+        <div class="h-24 max-md:h-[76px] flex items-center justify-between gap-5">
+            <div class="flex items-center gap-5 shrink-0">
+                <a href="index.html">
+                    <img data-image="global:1" src="images/logo.png"
+                         alt="Qatar Airways"
+                         class="w-36">
+                </a>
+                <div class="hidden md:block h-10 w-px bg-gray-300"></div>
+                <a href="oneworld.html" class="hidden md:block">
+                    <img data-image="global:2" src="images/oneworld.png"
+                         alt="oneworld"
+                         class="w-24">
+                </a>
+            </div>
+            <nav class="hidden lg:flex items-center gap-6 text-sm shrink-0">
+                <a href="#" class="hover:text-[#5c0a29]">Explore</a>
+                <a href="#" class="hover:text-[#5c0a29]">Book</a>
+                <a href="#" class="hover:text-[#5c0a29]">Experience</a>
+                <a href="#" class="hover:text-[#5c0a29]">Privilege Club</a>
+            </nav>
+            <div class="flex items-center gap-3 text-sm shrink-0">
+                <button class="hidden md:block text-xl"
+                        aria-label="Search">
+                    ⌕
+                </button>
+                <a href="help.html" class="hover:text-[#5c0a29]">
+    Help
+</a>
+                <span class="hidden md:block">EN</span>
+                <a href="login.html">Log in</a>
+                <span>|</span>
+                <a href="register.html" class="font-semibold whitespace-nowrap">Sign up</a>
+            </div>
+        </div>
+<section class="relative h-[520px] md:h-[650px] overflow-hidden">
+    <img data-image="home:1"
+        src="images/plane img.avif"
+        alt="Qatar Airways autumn offers"
+        class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,.52)_0%,rgba(0,0,0,.12)_72%),linear-gradient(0deg,rgba(0,0,0,.28),transparent_55%)]"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 h-full flex items-end pb-36 md:pb-40">
+        <div class="text-white max-w-xl">
+            <h1 class="text-5xl md:text-6xl font-light leading-tight">
+                A perfect journey
+                <br>
+                begins here
+            </h1>
+        </div>
+    </div>
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white text-center">
+        <div class="flex items-center gap-5">
+            <div>
+                <div class="text-3xl font-semibold">13</div>
+                <div class="text-xs uppercase">Hours</div>
+            </div>
+            <span class="text-3xl">:</span>
+            <div>
+                <div class="text-3xl font-semibold">38</div>
+                <div class="text-xs uppercase">Minutes</div>
+            </div>
+            <span class="text-3xl">:</span>
+            <div>
+                <div class="text-3xl font-semibold">42</div>
+                <div class="text-xs uppercase">Seconds</div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="booking" class="relative -mt-20 md:-mt-24 z-20 scroll-mt-24">
+    <div class="max-w-6xl mx-auto px-6">
+        <div class="bg-white shadow-[0_18px_55px_rgba(40,20,28,.16)] rounded-sm border border-gray-100">
+            <div class="grid grid-cols-2 md:grid-cols-4 border-b" role="tablist" aria-label="Booking options">
+                <button type="button" class="aria-selected:text-[#5c0a29] aria-selected:border-b-4 aria-selected:border-[#5c0a29] aria-selected:font-bold py-4 md:py-5 text-sm md:text-base" role="tab" aria-selected="true">
+                    Book a flight
+                </button>
+                <button type="button" class="aria-selected:text-[#5c0a29] aria-selected:border-b-4 aria-selected:border-[#5c0a29] aria-selected:font-bold py-4 md:py-5 text-sm md:text-base" role="tab" aria-selected="false">
+                    Stopover / Packages
+                </button>
+                <button type="button" class="aria-selected:text-[#5c0a29] aria-selected:border-b-4 aria-selected:border-[#5c0a29] aria-selected:font-bold py-4 md:py-5 text-sm md:text-base" role="tab" aria-selected="false">
+                    Manage / Check in
+                </button>
+                <button type="button" class="aria-selected:text-[#5c0a29] aria-selected:border-b-4 aria-selected:border-[#5c0a29] aria-selected:font-bold py-4 md:py-5 text-sm md:text-base" role="tab" aria-selected="false">
+                    Flight status
+                </button>
+            </div>
+            <div class="p-5 md:p-8">
+                <div class="flex flex-wrap gap-x-7 gap-y-3 mb-7 text-sm">
+                    
+                    <label class="flex items-center gap-2">
+                        <input
+                            type="radio"
+                            name="trip" checked
+                            class="accent-[#5c0a29]">
+                        One way
+                    </label>
+                    
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="border border-gray-400 p-4">
+                        <label class="block text-xs text-gray-500 mb-2">From</label>
+                        <select id="fromInput" aria-label="From" class="w-full outline-none text-sm bg-transparent"><option value="">Loading airports…</option></select>
+                    </div>
+                    <div class="border border-gray-400 p-4">
+                        <label class="block text-xs text-gray-500 mb-2">To</label>
+                        <select id="toInput" aria-label="To" class="w-full outline-none text-sm bg-transparent"><option value="">Loading airports…</option></select>
+                    </div>
+                    <div class="border border-gray-400 p-4">
+                        <label class="block text-xs text-gray-500 mb-2">Departure day (next 7 days)</label>
+                        <select id="departureInput" aria-label="Departure day" class="w-full outline-none text-sm bg-transparent"></select>
+                    </div>
+                    <div class="border border-gray-400 p-4">
+                        <label class="block text-xs text-gray-500 mb-2">Passengers</label>
+                        <select id="paxInput" aria-label="Passengers" class="w-full outline-none text-sm bg-transparent"><option value="1">1 Adult</option><option value="2">2 Adults</option><option value="3">3 Adults</option><option value="4">4 Adults</option><option value="5">5 Adults</option></select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                    <div class="border border-gray-400 p-4">
+                        <label class="block text-xs text-gray-500 mb-2">Cabin</label>
+                        <select id="cabinInput" aria-label="Cabin" class="w-full outline-none text-sm bg-transparent"><option>Economy</option><option>Business</option></select>
+                    </div>
+                    <p class="text-sm text-gray-500 self-center px-2">Flight times and fares are shown on the next page.</p>
+                </div>
+                <div class="flex justify-end mt-7">
+                    <button id="searchFlightsBtn" class="bg-[#5c0a29] text-white px-10 py-4 font-semibold hover:bg-[#45071f]">
+                        Search flights
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="whats-happening" class="py-[clamp(3.5rem,7vw,6.5rem)] bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="mb-8 md:mb-10">
+      <p class="text-xs md:text-sm uppercase tracking-[.22em] text-[#7d6470] mb-3">Discover more</p>
+      <h2 class="text-3xl md:text-4xl font-light text-gray-900">What's happening</h2>
+      <p class="mt-3 text-gray-500">Explore the latest experiences and offers from Qatar Airways.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <a href="#holidays" class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+        <div class="h-48 overflow-hidden"><img data-image="home:2" src="images/app.jpg" alt="Qatar Airways app" class="w-full h-full object-cover"></div>
+        <div class="p-5"><p class="text-xs uppercase tracking-wider text-gray-500">Travel smarter</p><h3 class="mt-2 text-xl font-medium">Your journey, in your hands</h3><span class="inline-block mt-4 text-sm font-semibold text-[#5c0a29]">Discover more →</span></div>
+      </a>
+      <a href="#destinations" class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+        <div class="h-48 overflow-hidden"><img data-image="home:3" src="images/istanbul.avif" alt="Istanbul destination" class="w-full h-full object-cover"></div>
+        <div class="p-5"><p class="text-xs uppercase tracking-wider text-gray-500">Get inspired</p><h3 class="mt-2 text-xl font-medium">Find your next destination</h3><span class="inline-block mt-4 text-sm font-semibold text-[#5c0a29]">Explore destinations →</span></div>
+      </a>
+      <a href="#holidays" class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+        <div class="h-48 overflow-hidden"><img data-image="home:4" src="images/suitcaseman.avif" alt="Business travel" class="w-full h-full object-cover"></div>
+        <div class="p-5"><p class="text-xs uppercase tracking-wider text-gray-500">Plan your trip</p><h3 class="mt-2 text-xl font-medium">Make every trip memorable</h3><span class="inline-block mt-4 text-sm font-semibold text-[#5c0a29]">Learn more →</span></div>
+      </a>
+      <a href="#holidays" class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+        <div class="h-48 overflow-hidden"><img data-image="home:5" src="images/hostess.jpg" alt="Qatar Airways onboard experience" class="w-full h-full object-cover"></div>
+        <div class="p-5"><p class="text-xs uppercase tracking-wider text-gray-500">On board</p><h3 class="mt-2 text-xl font-medium">Discover the onboard experience</h3><span class="inline-block mt-4 text-sm font-semibold text-[#5c0a29]">Explore now →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="destinations" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="mb-10">
+            <h2 class="text-4xl font-light text-gray-900">
+                Go where it's happening
+            </h2>
+            <p class="text-xl text-gray-500 mt-3">
+                Places we think you'll love
+            </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:6"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/horizontal-2/destinations/united-states/new-york/h2-new-york-city.jpg?wid=733&hei=425"
+                        alt="New York City"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        New York City
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        01 Feb 2027 - 04 Feb 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 281345
+                    </p>
+                </div>
+            </div>
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:7"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/square/destinations/qatar/doha/s-doha-aspire-park-greenery.jpg?wid=360&hei=360"
+                        alt="Doha"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        Doha
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        18 Jan 2027 - 19 Jan 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 235048
+                    </p>
+                </div>
+            </div>
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:8"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-states/washington/s-washington.jpg?wid=360&hei=360"
+                        alt="Washington"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        Washington
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        29 Mar 2027 - 01 Apr 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 362854
+                    </p>
+                </div>
+            </div>
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:9"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-kingom/london/s-london-outdoor.jpg?wid=360&hei=360"
+                        alt="London"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        London
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        18 Jan 2027 - 25 Jan 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 280034
+                    </p>
+                </div>
+            </div>
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:10"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-kingom/manchester/s-manchester-city2.jpg?wid=360&hei=360"
+                        alt="Manchester"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        Manchester
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        26 Jan 2027 - 18 Feb 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 241802
+                    </p>
+                </div>
+            </div>
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:11"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/horizontal-2/destinations/canada/toronto/h2-toronto.jpg?wid=733&hei=425"
+                        alt="Toronto"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        Toronto
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        08 Feb 2027 - 11 Feb 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 332485
+                    </p>
+                </div>
+            </div>
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:12"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/horizontal-2/destinations/united-states/chicago/h2-chicago-city-primary.jpg?wid=733&hei=425"
+                        alt="Chicago"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500"  >
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        Chicago
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        09 Nov 2026 - 12 Nov 2026
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 339517
+                    </p>
+                </div>
+            </div>
+            <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:13"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/square/destinations/australia/melbourne-/s-melbourne-outdoor.jpg?wid=360&hei=360"
+                        alt="Melbourne"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        Melbourne
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        01 Feb 2027 - 04 Feb 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 320851
+                    </p>
+                </div>
+            </div>
+           <div class="border border-[#e7e2e4] bg-white overflow-hidden [&_img]:transition-transform [&_img]:duration-[550ms] [&:hover_img]:scale-[1.045] group">
+                <div class="h-56 md:h-64 overflow-hidden">
+                    <img data-image="home:14"
+                        src="https://www.qatarairways.com/content/dam/images/renditions/square/destinations/united-states/dallas/s-dallas-city.jpg?wid=360&hei=360"
+                        alt="Dallas"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-2xl font-medium">
+                        Dallas
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2">
+                        08 Feb 2027 - 15 Feb 2027
+                    </p>
+                    <p class="mt-3 font-semibold">
+                        Economy from PKR 353977
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="mt-10">
+            <a href="flights.html" class="text-[#5c0a29] font-semibold underline">
+                View more fares
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="experiences" class="py-[clamp(3.5rem,7vw,6.5rem)] bg-[#f7f4f5]">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+      <div><p class="text-xs uppercase tracking-[.22em] text-[#7d6470] mb-3">More to explore</p><h2 class="text-3xl md:text-4xl font-light">Travel your way</h2></div>
+      <p class="max-w-xl text-gray-500">Enjoy thoughtful touches and exclusive experiences throughout your journey.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <article class="relative min-h-[300px] overflow-hidden bg-white group"><img data-image="home:15" src="images/hat.webp" alt="Qatar Airways Privilege Club benefits" class="absolute inset-0 w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent"></div><div class="absolute bottom-0 p-6 text-white"><p class="text-xs uppercase tracking-widest">Privilege Club</p><h3 class="mt-2 text-2xl font-medium">Earn and enjoy more</h3><a href="#" class="inline-block mt-4 text-sm underline">Discover benefits</a></div></article>
+      <article class="relative min-h-[300px] overflow-hidden bg-white group"><img data-image="home:16" src="images/seat.jpg" alt="Comfortable aircraft seating" class="absolute inset-0 w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent"></div><div class="absolute bottom-0 p-6 text-white"><p class="text-xs uppercase tracking-widest">Onboard experience</p><h3 class="mt-2 text-2xl font-medium">Comfort at every altitude</h3><a href="#" class="inline-block mt-4 text-sm underline">Explore onboard</a></div></article>
+      <article class="relative min-h-[300px] overflow-hidden bg-white group"><img data-image="home:17" src="images/suitcasewoman.jpg" alt="Qatar Airways travel benefits" class="absolute inset-0 w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent"></div><div class="absolute bottom-0 p-6 text-white"><p class="text-xs uppercase tracking-widest">Exclusive offers</p><h3 class="mt-2 text-2xl font-medium">Make more of your trip</h3><a href="#holidays" class="inline-block mt-4 text-sm underline">Explore offers</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="holidays" class="bg-gray-100 py-24">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 items-center gap-14">
+            <div>
+                <p class="text-sm uppercase tracking-widest text-gray-500">
+                    Qatar Airways Holidays
+                </p>
+                <h2 class="text-4xl font-light mt-4">
+                    Looking for a travel package?
+                </h2>
+                <p class="text-gray-600 mt-5 leading-7">
+                    Save more and earn greater rewards when you book your
+                    flight plus hotel package with Qatar Airways Holidays.
+                </p>
+                <button class="mt-7 bg-[#5c0a29] text-white px-8 py-4">
+                    Explore packages
+                </button>
+                            </div>
+            <div class="bg-white p-10 shadow-sm">
+                <h3 class="text-2xl font-medium">
+                    Plan your perfect journey
+                </h3>
+                <p class="text-gray-500 mt-4">
+                    Discover hotels, experiences and exclusive holiday packages.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section
+    class="relative py-24 bg-cover bg-center bg-[url('https://www.qatarairways.com/content/dam/images/custom/enl-subscribe-component/NL_Background_Desktop.png')]">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="relative max-w-4xl mx-auto px-6 text-center text-white">
+        <h2 class="text-4xl md:text-5xl font-light">
+            Never miss an offer
+        </h2>
+        <p class="mt-4 text-lg">
+            Subscribe and be the first to receive our exclusive offers.
+        </p>
+        <div class="mt-10 grid md:grid-cols-2 gap-4">
+            <input
+                type="email"
+                placeholder="Email address"
+                class="px-5 py-4 text-gray-800 outline-none">
+            <input
+                type="text"
+                placeholder="Preferred city of departure"
+                class="px-5 py-4 text-gray-800 outline-none">
+        </div>
+        <label class="flex items-start gap-3 text-left mt-6 text-sm">
+            <input type="checkbox" class="mt-1">
+            <span>
+                I'd like to receive offers and news from Qatar Airways.
+                I understand the Privacy Notice and acknowledge that I can
+                unsubscribe anytime.
+            </span>
+        </label>
+        <button class="mt-7 bg-white text-[#5c0a29] px-10 py-4 font-semibold">
+            Subscribe
+        </button>
+    </div>
+</section>
+<footer class="bg-[#1f1f1f] text-white">
+    <div class="max-w-7xl mx-auto px-6 py-14 md:py-16">
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10">
+            <div>
+                <h3 class="text-lg font-semibold mb-5">
+                    Qatar Airways
+                </h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li>
+                        <a href="#">About us</a>
+                    </li>
+                    <li>
+                        <a href="#">Careers</a>
+                    </li>
+                    <li>
+                        <a href="#">Press releases</a>
+                    </li>
+                    <li>
+                        <a href="#">Sponsorship</a>
+                    </li>
+                    <li>
+                        <a href="#">Al Darb Qatarisation</a>
+                    </li>
+                    <li>
+                        <a href="#">Annual reports</a>
+                    </li>
+                    <li>
+                        <a href="#">Environmental sustainability</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold mb-5">
+                    Group companies
+                </h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li>Hamad International Airport</li>
+                    <li>Qatar Executive</li>
+                    <li>Qatar Duty Free</li>
+                    <li>Qatar Airways Cargo</li>
+                    <li>Internal Media Services</li>
+                    <li>Design Organisation</li>
+                    <li>Group companies</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold mb-5">
+                    Business solutions
+                </h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li>Corporate travel</li>
+                    <li>Beyond Business</li>
+                    <li>QMICE meetings and events</li>
+                    <li>Advertise with us</li>
+                    <li>Affiliate marketing</li>
+                    <li>Trade partners</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold mb-5">
+                    Business partners
+                </h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li>e-Procurement</li>
+                    <li>Supplier Registration</li>
+                    <li>Trade partners</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold mb-5">
+                    Help
+                </h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li>Contact us</li>
+                    <li>Browse FAQs</li>
+                    <li>Travel alerts</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 my-12"></div>
+        <div>
+            <h3 class="text-xl font-semibold mb-8">
+                Awards & recognition
+            </h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <p class="font-semibold">
+                        World's Best Business Class
+                    </p>
+                </div>
+                <div>
+                    <p class="font-semibold">
+                        World's Best Onboard Wi-Fi
+                    </p>
+                </div>
+                <div>
+                    <p class="font-semibold">
+                        Best Airline in the Middle East
+                    </p>
+                </div>
+                <div>
+                    <p class="font-semibold">
+                        World's Best Business Class Lounge
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 mt-12 pt-8">
+            <div class="flex flex-wrap gap-5 text-xs text-gray-400">
+                <a href="#">Cookie policy</a>
+                <a href="#">Legal</a>
+                <a href="#">Privacy</a>
+                <a href="#">Accessibility</a>
+                <a href="#">Combating human trafficking</a>
+                <a href="#">Sitemap</a>
+            </div>
+            <p class="text-xs text-gray-500 mt-6">
+                © Qatar Airways. All rights reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/home.js"></script>
+
+<script src="js/site.js"></script>
+</body>
+</html>

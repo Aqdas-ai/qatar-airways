@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style type="text/tailwindcss">input,select{@apply border p-2 bg-white}button{@apply bg-[#5c0a29] text-white px-4 py-2}form{@apply flex flex-wrap gap-2 my-3}h2{@apply text-2xl mt-8}</style>
+</head>
+<body class="bg-gray-100 p-5"><main class="max-w-5xl mx-auto">
+<a href="index.html" class="underline">Home</a> <a href="admin-flights.html" class="underline ml-4">Flights</a>
+<p id="status" role="status" class="sticky top-0 bg-yellow-100 p-2"></p>
+<h2>Website name</h2>
+<form id="settings"><input name="siteName" placeholder="Website name" required><button>Save</button></form>
+<h2>Alerts</h2>
+<form id="alertForm"><input name="title" placeholder="Alert text" required class="grow"><input name="label" placeholder="Date or label"><button>Add alert</button></form>
+<ul id="alerts" class="space-y-2"></ul>
+<h2>Images and logos</h2>
+<form id="imageForm">
+<select name="page"><option value="global">Logo (all pages)</option><option value="home">Home</option><option value="help">Help</option><option value="oneworld">oneworld</option></select>
+<input name="label" placeholder="Label" required><input name="image" type="file" accept="image/*" required><button>Add image</button>
+</form>
+<div id="images" class="grid gap-4 sm:grid-cols-3"></div>
+</main><script src="js/api.js"></script><script src="js/admin.js"></script></body>
+</html>
